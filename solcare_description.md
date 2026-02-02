@@ -1,0 +1,9 @@
+Solcare is a modern solar care and services platform designed to simplify how solar system owners maintain and manage their solar assets. It is a mobile-first solution that enables homeowners and businesses to access professional solar services such as panel cleaning, inspection, and preventive maintenance through a simple and intuitive app experience.
+
+Solcare focuses on post-installation solar care, helping users protect their investment, improve system efficiency, and extend the life of their solar panels. The platform bridges the gap between solar system owners and verified service professionals, ensuring reliable, timely, and high-quality solar maintenance.
+
+The brand represents trust, engineering reliability, and long-term performance. Solcare is backed by deep solar industry expertise and is built for the Indian market, where dust, pollution, and weather conditions significantly impact solar output. The experience is designed to be effortless, transparent, and professional.
+
+Visually, Solcare should feel clean, premium, and future-ready. The design language is modern and app-centric, with smooth curves, soft gradients inspired by sunlight and clean energy, rounded elements, and a calm, confident aesthetic. The overall vibe is that of a credible solar-tech brand that feels approachable, efficient, and built for scale.
+
+Solcare is not a marketplace or booking website. It is a product showcase and brand storytelling platform that highlights the mobile app, explains how solar services are accessed through the app, and builds trust with users who want dependable solar care without complexity.
